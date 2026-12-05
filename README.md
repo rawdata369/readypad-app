@@ -20,15 +20,20 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 
 ## What's Built So Far
 - **The plan**: the name, what ReadyPad must always do, and the tools to test every change in the app itself, including files in every text encoding and line ending
+- **The design**:
+  - Closing a tab never asks you anything. Closed something by mistake? Reopen it, for up to 30 days
+  - ReadyPad has its own tab strip in the title bar, with a dot on tabs that have unsaved changes
+  - Short, familiar menus to start. More tools (line numbers, text tools, find in files and more) are there when you turn them on
+- **Where it's coming**: the Mac App Store and a direct download, for macOS 15 and later
 - The app itself comes next
 
 ## Roadmap
 | Phase | Status |
 | --- | --- |
-| Foundations | In progress · December 2026: the name, the plan, a native Mac app in Swift with a Rust core |
-| The Editor: a window of tabs, typing, open and save | Planned |
+| Foundations | Done · December 2026: the name, the plan and the design, a native Mac app in Swift with a Rust core |
+| The Editor: a window of tabs, typing, files opened and saved exactly as they were | Next |
 | Nothing Lost: every tab kept and restored, saved or not | Planned |
-| The Notepad++ Touch: find and replace, encodings, line endings, recent files | Planned |
+| More When You Want It: the first optional tools, recent files, very large files | Planned |
 | Polish and Release | Planned |
 
 ## Get Involved
