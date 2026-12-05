@@ -25,13 +25,14 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
   - ReadyPad has its own tab strip in the title bar, with a dot on tabs that have unsaved changes
   - Short, familiar menus to start. More tools (line numbers, text tools, find in files and more) are there when you turn them on
 - **Where it's coming**: the Mac App Store and a direct download, for macOS 15 and later
-- **The first build**: ReadyPad launches straight onto a blank page, ready for typing, with no dialog first. What you type stays exactly as typed (no curly quotes or autocorrect sneaking in), and quitting never asks a question. Tabs come next
+- **The first build**: ReadyPad launches straight onto a blank page, ready for typing, with no dialog first. What you type stays exactly as typed (no curly quotes or autocorrect sneaking in), and quitting never asks a question
+- **Tabs**: open as many as you like, each with its own text and undo, in ReadyPad's own tab bar in the title bar. A dot marks unsaved changes; drag tabs into order; ⌃Tab and ⌘1 to ⌘9 move between them. Closing a tab never asks, and ⇧⌘T brings it back with its text. Keeping your tabs after you quit, and opening and saving files, come next
 
 ## Roadmap
 | Phase | Status |
 | --- | --- |
 | Foundations | Done · December 2026: the name, the plan and the design, a native Mac app in Swift with a Rust core |
-| The Editor: a window of tabs, typing, files opened and saved exactly as they were | Under way · the first build opens on a page |
+| The Editor: a window of tabs, typing, files opened and saved exactly as they were | Under way · the first build opens on a page, with tabs |
 | Nothing Lost: every tab kept and restored, saved or not | Planned |
 | More When You Want It: the first optional tools, recent files, very large files | Planned |
 | Polish and Release | Planned |
