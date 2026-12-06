@@ -31,15 +31,16 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 - **Menus, the status bar and the look**: short, familiar menus; a status bar showing the line and column and the file's encoding and line endings in plain words; find and replace with the Mac's own find bar; Word Wrap and the text size, remembered for next time; File › Recently Closed for the last ten tabs you closed; a monospaced font in light and dark, and a tab bar that fades softly where more tabs wait. Settings › Features is ready for the optional tools to come
 
 - **Encodings and line endings**: click the encoding in the status bar to reopen a file ReadyPad read the wrong way, say a Japanese file taken for Western, or to convert it to another of 16 encodings, grouped by language. Click the line endings to switch between Unix, Windows and classic Mac, or to make a file that mixes them consistent. The Save panel offers both. A character the new encoding can't hold is named, with its line, before anything changes, and the tab shows a dot until you save
-- **Your tabs come back**: quit ReadyPad, restart the Mac, or have it crash, and every tab returns with its text, saved or not, in its order, each with its cursor and the place you had scrolled to. Quitting never asks. A file you hadn't changed is read fresh, so it shows what's on disk now. Closed tabs stay in Recently Closed across restarts. Next: tabs whose file was moved or deleted while ReadyPad was closed
+- **Your tabs come back**: quit ReadyPad, restart the Mac, or have it crash, and every tab returns with its text, saved or not, in its order, each with its cursor and the place you had scrolled to. Quitting never asks. A file you hadn't changed is read fresh, so it shows what's on disk now. Closed tabs stay in Recently Closed across restarts
+- **Files that moved or went away**: move or rename a file while ReadyPad is closed and its tab follows it. If a file was deleted, put in the Trash or is on a disk that isn't connected, its tab stays, says so plainly, and keeps any text you had typed; saving asks where. A tab with nothing left to show offers Locate… to choose the file again. Connect the disk and its tabs fill in on their own
 
 ## Roadmap
 | Phase | Status |
 | --- | --- |
 | Foundations | Done · December 2026: the name, the plan and the design, a native Mac app in Swift with a Rust core |
 | The Editor: a window of tabs, typing, files opened and saved exactly as they were | Done · December 2026: opens on a page, with tabs; files opened and saved exactly; menus, find and the status bar; any encoding and line ending |
-| Nothing Lost: every tab kept and restored, saved or not | In progress: tabs kept and restored; next, files moved or deleted while closed |
-| More When You Want It: the first optional tools, recent files, very large files | Planned |
+| Nothing Lost: every tab kept and restored, saved or not | Done · December 2026: tabs kept and restored after a quit, restart or crash; files moved, deleted or on a disconnected disk handled without losing a tab |
+| More When You Want It: the first optional tools, recent files, very large files | Next |
 | Polish and Release | Planned |
 
 ## Get Involved
