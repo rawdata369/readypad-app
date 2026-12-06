@@ -30,14 +30,15 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 - **Opening and saving files**: open files with ⌘O, from Finder's Open With, or by dropping them on ReadyPad in the Dock, each in its own tab named after the file. ⌘S saves straight away, without a question once a tab has a file; Save As makes a copy elsewhere. A file keeps its text encoding, line endings, Finder tags and creation date, and a file you didn't change isn't rewritten. If a file is read-only, can't hold a character you typed, or was changed by another app since you opened it, ReadyPad tells you plainly and your text stays in its tab. Large files open in the background, so you can type straight away
 - **Menus, the status bar and the look**: short, familiar menus; a status bar showing the line and column and the file's encoding and line endings in plain words; find and replace with the Mac's own find bar; Word Wrap and the text size, remembered for next time; File › Recently Closed for the last ten tabs you closed; a monospaced font in light and dark, and a tab bar that fades softly where more tabs wait. Settings › Features is ready for the optional tools to come
 
-- **Encodings and line endings**: click the encoding in the status bar to reopen a file ReadyPad read the wrong way, say a Japanese file taken for Western, or to convert it to another of 16 encodings, grouped by language. Click the line endings to switch between Unix, Windows and classic Mac, or to make a file that mixes them consistent. The Save panel offers both. A character the new encoding can't hold is named, with its line, before anything changes, and the tab shows a dot until you save. Next: keeping your tabs after you quit
+- **Encodings and line endings**: click the encoding in the status bar to reopen a file ReadyPad read the wrong way, say a Japanese file taken for Western, or to convert it to another of 16 encodings, grouped by language. Click the line endings to switch between Unix, Windows and classic Mac, or to make a file that mixes them consistent. The Save panel offers both. A character the new encoding can't hold is named, with its line, before anything changes, and the tab shows a dot until you save
+- **Your tabs come back**: quit ReadyPad, restart the Mac, or have it crash, and every tab returns with its text, saved or not, in its order, each with its cursor and the place you had scrolled to. Quitting never asks. A file you hadn't changed is read fresh, so it shows what's on disk now. Closed tabs stay in Recently Closed across restarts. Next: tabs whose file was moved or deleted while ReadyPad was closed
 
 ## Roadmap
 | Phase | Status |
 | --- | --- |
 | Foundations | Done · December 2026: the name, the plan and the design, a native Mac app in Swift with a Rust core |
 | The Editor: a window of tabs, typing, files opened and saved exactly as they were | Done · December 2026: opens on a page, with tabs; files opened and saved exactly; menus, find and the status bar; any encoding and line ending |
-| Nothing Lost: every tab kept and restored, saved or not | Next |
+| Nothing Lost: every tab kept and restored, saved or not | In progress: tabs kept and restored; next, files moved or deleted while closed |
 | More When You Want It: the first optional tools, recent files, very large files | Planned |
 | Polish and Release | Planned |
 
