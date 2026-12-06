@@ -26,13 +26,14 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
   - Short, familiar menus to start. More tools (line numbers, text tools, find in files and more) are there when you turn them on
 - **Where it's coming**: the Mac App Store and a direct download, for macOS 15 and later
 - **The first build**: ReadyPad launches straight onto a blank page, ready for typing, with no dialog first. What you type stays exactly as typed (no curly quotes or autocorrect sneaking in), and quitting never asks a question
-- **Tabs**: open as many as you like, each with its own text and undo, in ReadyPad's own tab bar in the title bar. A dot marks unsaved changes; drag tabs into order; ⌃Tab and ⌘1 to ⌘9 move between them. Closing a tab never asks, and ⇧⌘T brings it back with its text. Keeping your tabs after you quit, and opening and saving files, come next
+- **Tabs**: open as many as you like, each with its own text and undo, in ReadyPad's own tab bar in the title bar. A dot marks unsaved changes; drag tabs into order; ⌃Tab and ⌘1 to ⌘9 move between them. Closing a tab never asks, and ⇧⌘T brings it back with its text
+- **Opening and saving files**: open files with ⌘O, from Finder's Open With, or by dropping them on ReadyPad in the Dock, each in its own tab named after the file. ⌘S saves straight away, without a question once a tab has a file; Save As makes a copy elsewhere. A file keeps its text encoding, line endings, Finder tags and creation date, and a file you didn't change isn't rewritten. If a file is read-only, can't hold a character you typed, or was changed by another app since you opened it, ReadyPad tells you plainly and your text stays in its tab. Large files open in the background, so you can type straight away. Keeping your tabs after you quit comes next
 
 ## Roadmap
 | Phase | Status |
 | --- | --- |
 | Foundations | Done · December 2026: the name, the plan and the design, a native Mac app in Swift with a Rust core |
-| The Editor: a window of tabs, typing, files opened and saved exactly as they were | Under way · the first build opens on a page, with tabs |
+| The Editor: a window of tabs, typing, files opened and saved exactly as they were | Under way · opens on a page, with tabs; files opened and saved exactly; menus and the status bar next |
 | Nothing Lost: every tab kept and restored, saved or not | Planned |
 | More When You Want It: the first optional tools, recent files, very large files | Planned |
 | Polish and Release | Planned |
