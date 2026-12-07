@@ -33,6 +33,7 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 - **Encodings and line endings**: click the encoding in the status bar to reopen a file ReadyPad read the wrong way, say a Japanese file taken for Western, or to convert it to another of 16 encodings, grouped by language. Click the line endings to switch between Unix, Windows and classic Mac, or to make a file that mixes them consistent. The Save panel offers both. A character the new encoding can't hold is named, with its line, before anything changes, and the tab shows a dot until you save
 - **Your tabs come back**: quit ReadyPad, restart the Mac, or have it crash, and every tab returns with its text, saved or not, in its order, each with its cursor and the place you had scrolled to. Quitting never asks. A file you hadn't changed is read fresh, so it shows what's on disk now. Closed tabs stay in Recently Closed across restarts
 - **Files that moved or went away**: move or rename a file while ReadyPad is closed and its tab follows it. If a file was deleted, put in the Trash or is on a disk that isn't connected, its tab stays, says so plainly, and keeps any text you had typed; saving asks where. A tab with nothing left to show offers Locate… to choose the file again. Connect the disk and its tabs fill in on their own
+- **Very long lines**: a file with an enormously long line, such as minified JSON or a one-line log, opens at once and stays quick: turning Word Wrap on or off no longer freezes the window, and typing in it is immediate. Such a line is shown in rows of about 2,000 characters, broken after a space or a comma where it can be; the file itself is never changed. Very large files jump to their end and take typing at once
 
 ## Roadmap
 | Phase | Status |
@@ -40,7 +41,7 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 | Foundations | Done · December 2026: the name, the plan and the design, a native Mac app in Swift with a Rust core |
 | The Editor: a window of tabs, typing, files opened and saved exactly as they were | Done · December 2026: opens on a page, with tabs; files opened and saved exactly; menus, find and the status bar; any encoding and line ending |
 | Nothing Lost: every tab kept and restored, saved or not | Done · December 2026: tabs kept and restored after a quit, restart or crash; files moved, deleted or on a disconnected disk handled without losing a tab |
-| More When You Want It: the first optional tools, recent files, very large files | Next |
+| More When You Want It: the first optional tools, recent files, very large files | In progress · very long lines and very large files without freezing; next, recent files and noticing a file changed by another app |
 | Polish and Release | Planned |
 
 ## Get Involved
