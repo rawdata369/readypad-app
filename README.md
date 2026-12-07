@@ -40,6 +40,19 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 - **Text tools**: turn them on in Settings › Features and a Text menu appears to sort lines (A to Z, Z to A, ignoring case, or by number, so file9 comes before file10), reverse them, remove duplicate or blank lines, change case (UPPERCASE, lowercase, Title Case, Sentence case) and trim stray spaces. Each works on your selection or the whole page, one ⌘Z undoes it, and your file's line endings are kept. Even a 50 MB file is sorted in a fraction of a second
 - **Syntax colouring**: turn it on in Settings › Features and code shows in colour, in almost 200 languages, found from the file's name or its first line, in colours close to Xcode's for light and dark mode. ReadyPad asks first, in a bar over the page: "This looks like Python." Show it in Python, keep it plain, or tick "Always for .py files" so it stops asking. The language shows at the end of the status bar, where a click changes it, and each tab remembers its choice. The colours are drawn over your text and never saved into it, and even a 4 MB file colours without making you wait
 
+## Screenshots
+**Exactly as typed**: text lined up with spaces stays lined up, with no surprise full stops after two spaces.
+
+![A packing list lined up with spaces in ReadyPad](media/exactly-as-typed.png)
+
+**Settings › Features**: ReadyPad starts simple; turn on the tools you want.
+
+![The Features window with line numbers, text tools, syntax colouring and the Encoding menu](media/settings-features.png)
+
+**The Encoding menu**: reopen a file read the wrong way in any of 16 encodings, grouped by language.
+
+![Encoding › Reopen with Encoding, listing encodings by language](media/encoding-reopen.png)
+
 ## Roadmap
 | Phase | Status |
 | --- | --- |
