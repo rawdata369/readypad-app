@@ -54,6 +54,18 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 
 ![Encoding › Reopen with Encoding, listing encodings by language](media/encoding-reopen.png)
 
+**Find in files**: search every file of a folder, with a filter if you like. Files that aren't text, or are very large, are passed over and counted.
+
+![The Find window looking in a folder, and 7 matches in 4 files listed in the pane under the page](media/find-in-files.png)
+
+**A result opens its file**: a double click opens the file with the match selected, in whatever encoding it was saved.
+
+![A Windows-1252 file opened from a search result, its match selected](media/result-opens-file.png)
+
+**Replace in files, never saved**: replacing in a folder asks first, then opens each changed file in its own tab, unsaved, until you choose to save.
+
+![Four tabs with unsaved changes after Replace All in a folder](media/replace-in-files.png)
+
 ## Roadmap
 | Phase | Status |
 | --- | --- |
