@@ -38,6 +38,7 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 - **Files changed by another app**: if another app changes a file you have open, ReadyPad shows the new text right away; if you have unsaved changes, a bar over the page asks: Reload (which you can undo) or Keep Mine. A file renamed while open is followed; one deleted keeps its tab and your text
 - **Line numbers**: the first tool you turn on in Settings › Features. Each line is numbered beside the page (a long line that wraps gets one number), the line you're on is gently highlighted, and Edit › Go to Line (⌘L), or a click on the line and column in the status bar, jumps to any line, even in a file of hundreds of thousands of lines
 - **Text tools**: turn them on in Settings › Features and a Text menu appears to sort lines (A to Z, Z to A, ignoring case, or by number, so file9 comes before file10), reverse them, remove duplicate or blank lines, change case (UPPERCASE, lowercase, Title Case, Sentence case) and trim stray spaces. Each works on your selection or the whole page, one ⌘Z undoes it, and your file's line endings are kept. Even a 50 MB file is sorted in a fraction of a second
+- **Syntax colouring**: turn it on in Settings › Features and code shows in colour, in almost 200 languages, found from the file's name or its first line, in colours close to Xcode's for light and dark mode. ReadyPad asks first, in a bar over the page: "This looks like Python." Show it in Python, keep it plain, or tick "Always for .py files" so it stops asking. The language shows at the end of the status bar, where a click changes it, and each tab remembers its choice. The colours are drawn over your text and never saved into it, and even a 4 MB file colours without making you wait
 
 ## Roadmap
 | Phase | Status |
@@ -45,7 +46,7 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 | Foundations | Done · December 2026: the name, the plan and the design, a native Mac app in Swift with a Rust core |
 | The Editor: a window of tabs, typing, files opened and saved exactly as they were | Done · December 2026: opens on a page, with tabs; files opened and saved exactly; menus, find and the status bar; any encoding and line ending |
 | Nothing Lost: every tab kept and restored, saved or not | Done · December 2026: tabs kept and restored after a quit, restart or crash; files moved, deleted or on a disconnected disk handled without losing a tab |
-| More When You Want It: the first optional tools, recent files, very large files | In progress · very long lines and very large files without freezing; recent files; noticing a file changed by another app; line numbers, the current line and Go to Line; text tools. Next, syntax colouring for every language, offered in a bar, never a dialog |
+| More When You Want It: the first optional tools, recent files, very large files | In progress · very long lines and very large files without freezing; recent files; noticing a file changed by another app; line numbers, the current line and Go to Line; text tools; syntax colouring for almost 200 languages, offered in a bar, never a dialog |
 | Polish and Release | Planned |
 
 ## Get Involved
