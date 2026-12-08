@@ -80,6 +80,26 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 
 ![The question before deleting the session Main, saying its unsaved tabs go to Recently Closed for 30 days](media/delete-session.png)
 
+**Column editing**: an Option-drag selects a box, the same columns on every line; shorter lines show a cursor at their end.
+
+![A box selected over the equals signs of eight lines, a cursor at the end of a short line and an empty one](media/column-box.png)
+
+**Typed once, into every line**: what you type goes into every line of the box at once; a short line takes it at its end.
+
+![":=" typed into all eight lines of the box at once](media/typed-into-every-line.png)
+
+**The Column Editor**: put a text, or a run of numbers with a step, a repeat and zeros in front, down a column.
+
+![The Column Editor with Numbers chosen, starting at 8 with leading zeros](media/column-editor.png)
+
+**Numbers in any base**: ten lines numbered in decimal, then again in hexadecimal.
+
+![Ten lines reading item0809, item090A through item1712](media/column-numbers-hex.png)
+
+**100,000 lines at once**: one key into 100,000 lines of a 50 MB log, in about a twentieth of a second.
+
+![A 50 MB log with "#ab" typed at the start of its first 100,000 lines](media/100k-lines-at-once.png)
+
 ## Roadmap
 | Phase | Status |
 | --- | --- |
