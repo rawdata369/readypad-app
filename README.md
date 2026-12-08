@@ -67,6 +67,18 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 
 ![Four tabs with unsaved changes after Replace All in a folder](media/replace-in-files.png)
 
+**Named sessions**: the session you're in shows at the bottom left; a click lists every session with its tabs, ready to switch.
+
+![The sessions menu above the status bar, listing Main with 1 tab and Work with 3 tabs](media/sessions-menu.png)
+
+**Back as you left it**: open a session again and its tabs return with their unsaved changes, each file in its own encoding.
+
+![Three tabs back in the Work session, a Windows-1252 file shown in its encoding with Windows line endings](media/session-back-as-left.png)
+
+**Nothing lost on delete**: deleting a session asks first, and its unsaved tabs wait in Recently Closed for 30 days.
+
+![The question before deleting the session Main, saying its unsaved tabs go to Recently Closed for 30 days](media/delete-session.png)
+
 ## Roadmap
 | Phase | Status |
 | --- | --- |
