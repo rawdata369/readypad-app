@@ -114,6 +114,22 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 
 ![A 50 MB log split: line 1 in the top pane, the last lines and the word "end" in the bottom pane](media/50mb-both-ends.png)
 
+**Document map**: the whole page in miniature at the window's edge, in its colours, the part you are looking at marked; click or drag there to move through it.
+
+![A 1,600-line Python file with its document map at the right edge, the lines in view shaded](media/map-python.png)
+
+**The map with a split page**: it follows the pane you are typing in, here the lower one at the end of the file.
+
+![A Python file split in two panes, the map's shaded box at its foot beside the lower pane](media/map-split.png)
+
+**In the dark**: the map follows the app's appearance.
+
+![The Python file and its document map in the dark appearance](media/map-dark.png)
+
+**A 50 MB log**: the marked part dragged to the middle, line 376,550 of 641,027, nothing waiting.
+
+![A 50 MB log at line 376,550 with its document map, the shaded box part way down](media/map-50mb.png)
+
 ## Roadmap
 | Phase | Status |
 | --- | --- |
