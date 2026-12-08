@@ -101,6 +101,18 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 
 ![A 50 MB log with "#ab" typed at the start of its first 100,000 lines](media/100k-lines-at-once.png)
 
+**Split view**: one file in two panes, each scrolled to its own place with its own cursor; type in either and both show it.
+
+![A Python file split in two panes, the top at its first function and the bottom at its 36th, line numbers in each](media/split-two-places.png)
+
+**Side by side**: turn the split sideways, each pane keeping the line it was on, coloured in both.
+
+![The same Python file in two panes side by side, scrolled to different places](media/side-by-side.png)
+
+**Both ends of a 50 MB file**: its first line above, its last below, a word typed at the very end, nothing waiting.
+
+![A 50 MB log split: line 1 in the top pane, the last lines and the word "end" in the bottom pane](media/50mb-both-ends.png)
+
 ## Roadmap
 | Phase | Status |
 | --- | --- |
