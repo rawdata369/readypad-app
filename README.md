@@ -4,7 +4,7 @@
 
 ReadyPad opens on a page you can type into the moment you launch it. No folder to pick, no file to name, no dialog in the way. Every tab you leave open, saved or not, is still there the next time you open it, even after a restart. When you want a real file, save it, wherever and whenever you like.
 
-**Version 0.1.1** · [Download it at readypad.app](https://readypad.app/#get) · for Macs with Apple Silicon, macOS 15 and later
+**Version 0.1.2** · [Download it at readypad.app](https://readypad.app/#get) · for Macs with Apple Silicon, macOS 15 and later
 
 > This repository is ReadyPad's public home: progress, screenshots as they come, and a place for your questions and ideas. The app's source code is private while we build it.
 
@@ -16,7 +16,7 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 - **Save when you're ready**: a file on disk is your choice, never a toll to start writing, and ReadyPad never nags about unsaved tabs
 - **Your files, exactly as they were**: open a file and save it, and it stays byte-for-byte the same, its text encoding and line endings included, whether it came from a Mac, Windows or Linux
 - **Structured like Notepad++, made for the Mac**: tabs, find and replace, encodings shown plainly, in a native Mac window that feels at home
-- **Private by design**: everything stays on your Mac. No accounts, no analytics, no telemetry
+- **Private by design**: everything stays on your Mac. No accounts, no analytics, no telemetry. ReadyPad reaches the network for two things only: checking a licence key, and reading the newest version's number from readypad.app at most once a day, which you can turn off
 
 ## What's Built So Far
 - **The plan**: the name, what ReadyPad must always do, and the tools to test every change in the app itself, including files in every text encoding and line ending
@@ -37,7 +37,9 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 - **Open Recent**: File › Open Recent lists the files you opened or saved lately, newest first, and follows a file you moved
 - **Files changed by another app**: if another app changes a file you have open, ReadyPad shows the new text right away; if you have unsaved changes, a bar over the page asks: Reload (which you can undo) or Keep Mine. A file renamed while open is followed; one deleted keeps its tab and your text
 - **Line numbers**: the first tool you turn on in Settings › Features. Each line is numbered beside the page (a long line that wraps gets one number), the line you're on is gently highlighted, and Edit › Go to Line (⌘L), or a click on the line and column in the status bar, jumps to any line, even in a file of hundreds of thousands of lines
-- **Text tools**: turn them on in Settings › Features and a Text menu appears to sort lines (A to Z, Z to A, ignoring case, or by number, so file9 comes before file10), reverse them, remove duplicate or blank lines, change case (UPPERCASE, lowercase, Title Case, Sentence case) and trim stray spaces. Each works on your selection or the whole page, one ⌘Z undoes it, and your file's line endings are kept. Even a 50 MB file is sorted in a fraction of a second
+- **The Format menu and format bar**: choose the font, text size and line spacing of your pages; change case (UPPERCASE, lowercase, Title Case, Sentence case); and type Markdown marks for bold, italic, headings, lists and links with a shortcut. Your files stay plain text. View › Show Format Bar puts the same tools in a row under the tabs; it is hidden until you ask for it. Free for ever
+- **Word of a new version**: when one is out, a bar over the page says so, never a pop-up at launch. Turn it off in Settings › General, or look at once with ReadyPad › Check for Updates…
+- **Text tools**: turn them on in Settings › Features and a Text menu appears to sort lines (A to Z, Z to A, ignoring case, or by number, so file9 comes before file10), reverse them, remove duplicate or blank lines and trim stray spaces. Each works on your selection or the whole page, one ⌘Z undoes it, and your file's line endings are kept. Even a 50 MB file is sorted in a fraction of a second
 - **Syntax colouring**: turn it on in Settings › Features and code shows in colour, in almost 200 languages, found from the file's name or its first line, in colours close to Xcode's for light and dark mode. ReadyPad asks first, in a bar over the page: "This looks like Python." Show it in Python, keep it plain, or tick "Always for .py files" so it stops asking; change your mind any time from the language menu or Settings. With colouring off, the same bar offers it on each code file you open, until you choose Don't Offer Again. The language shows at the end of the status bar, where a click changes it, and each tab remembers its choice. The colours are drawn over your text and never saved into it, and even a 4 MB file colours without making you wait
 - **Search**: turn it on in Settings › Features for a Search menu and a Find window. Find plain text or a regular expression, match case or whole words only, in the tab in front, in every open tab at once, or in every file of a folder you choose, with a filter such as `*.md`, hidden files such as `.env` included if you tick them. Files that aren't text, or are very large, are passed over and counted. Find All lists every match in a pane under the page, tab by tab with its line, and a click takes you straight there; F4 steps through them. Replace one match or all of them, with a regular expression's groups if you like, in one step that ⌘Z takes back, and nothing is saved until you choose: replacing in a folder asks first, then opens each changed file in its own tab, unsaved. Even a 50 MB file is searched in under two seconds while you keep typing
 - **Named sessions**: turn them on in Settings › Features to keep groups of tabs under a name, say Work and Home, and switch between them from File › Sessions or the session's name at the bottom left of the window. A session comes back exactly as you left it: its tabs in order, unsaved text, files in their own encodings, and the cursor where it was. Sessions are kept as you go, like every tab in ReadyPad, so there is nothing to save. Deleting a session asks first, and its unsaved tabs wait in File › Recently Closed for 30 days
@@ -114,6 +116,10 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 
 ![A 50 MB log split: line 1 in the top pane, the last lines and the word "end" in the bottom pane](media/50mb-both-ends.png)
 
+**The format bar**: font, size, spacing, case and Markdown marks in a row under the tabs, when you want it there.
+
+![The format bar under the tabs, over a trip list written with Markdown marks](media/format-bar.png)
+
 **Document map**: the whole page in miniature at the window's edge, in its colours, the part you are looking at marked; click or drag there to move through it.
 
 ![A 1,600-line Python file with its document map at the right edge, the lines in view shaded](media/map-python.png)
@@ -137,7 +143,7 @@ Windows has Notepad and Notepad++: launch them and a page is waiting, and your u
 | The Editor: a window of tabs, typing, files opened and saved exactly as they were | Done · December 2026: opens on a page, with tabs; files opened and saved exactly; menus, find and the status bar; any encoding and line ending |
 | Nothing Lost: every tab kept and restored, saved or not | Done · December 2026: tabs kept and restored after a quit, restart or crash; files moved, deleted or on a disconnected disk handled without losing a tab |
 | More When You Want It: the first optional tools, recent files, very large files | In progress · very long lines and very large files without freezing; recent files; noticing a file changed by another app; line numbers, the current line and Go to Line; text tools; syntax colouring for almost 200 languages, offered in a bar, never a dialog; an Encoding menu; search with regular expressions across all open tabs and in the files of a folder; named sessions, groups of tabs you switch between; column editing and a Column Editor for text and numbers; split view, one page in two panes; a document map, the page in miniature beside it. Every optional tool planned is built |
-| Polish and Release | Version 0.1.1 released · December 2026: appearance, System, Light or Dark; the app icon; a 14-day trial, then one payment; signed and notarized by Apple; licence notices in ReadyPad › Acknowledgements. Next: more polish, and the Mac App Store |
+| Polish and Release | Version 0.1.2 released · December 2026: the Format menu and format bar, and word of new versions; appearance, System, Light or Dark; the app icon; a 14-day trial, then one payment; signed and notarized by Apple; licence notices in ReadyPad › Acknowledgements. Next: more polish, and the Mac App Store |
 
 ## Get Involved
 - **Questions, ideas, or just want to say hi?** Start a thread in [Discussions](../../discussions).
