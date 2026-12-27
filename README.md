@@ -9,13 +9,13 @@ ReadyPad opens on a page you can type into the moment you launch it. No folder t
 > This repository is ReadyPad's public home: progress, screenshots as they come, and a place for your questions and ideas. The app's source code is private while we build it.
 
 ## The Idea
-Windows has Notepad and Notepad++: launch them and a page is waiting, and your unsaved tabs are still there tomorrow. On the Mac, most editors ask where to save before you've written a word. ReadyPad brings that open-first way of working to the Mac.
+Windows has Notepad: launch it and a page is waiting, and your unsaved tabs are still there tomorrow. On the Mac, most editors ask where to save before you've written a word. ReadyPad brings that open-first way of working to the Mac.
 
 - **A page the moment it opens**: launch and type. Nothing to set up first
 - **Nothing lost**: every tab, saved to a file or not, comes back after you quit, restart or update, and if the app ever stops unexpectedly
 - **Save when you're ready**: a file on disk is your choice, never a toll to start writing, and ReadyPad never nags about unsaved tabs
 - **Your files, exactly as they were**: open a file and save it, and it stays byte-for-byte the same, its text encoding and line endings included, whether it came from a Mac, Windows or Linux
-- **Structured like Notepad++, made for the Mac**: tabs, find and replace, encodings shown plainly, in a native Mac window that feels at home
+- **A full editor's structure, made for the Mac**: tabs, find and replace, encodings shown plainly, in a native Mac window that feels at home
 - **Private by design**: everything stays on your Mac. No accounts, no analytics, no telemetry. ReadyPad reaches the network for two things only: checking a licence key, and reading the newest version's number from readypad.app at most once a day, which you can turn off
 
 ## What's Built So Far
