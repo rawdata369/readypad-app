@@ -4,7 +4,7 @@
 
 ReadyPad opens on a page you can type into the moment you launch it. No folder to pick, no file to name, no dialog in the way. Every tab you leave open, saved or not, is still there the next time you open it, even after a restart. When you want a real file, save it, wherever and whenever you like.
 
-**Version 1.0.1** · [Download it at readypad.app](https://readypad.app/#get) · for Macs with Apple Silicon, macOS 15 and later
+**Version 1.0.2** · [Download it at readypad.app](https://readypad.app/#get) · for Macs with Apple Silicon, macOS 15 and later
 
 > This repository is ReadyPad's public home: progress, screenshots as they come, and a place for your questions and ideas. The app's source code is private while we build it.
 
@@ -35,7 +35,7 @@ Windows has Notepad: launch it and a page is waiting, and your unsaved tabs are 
 - **Files that moved or went away**: move or rename a file while ReadyPad is closed and its tab follows it. If a file was deleted, put in the Trash or is on a disk that isn't connected, its tab stays, says so plainly, and keeps any text you had typed; saving asks where. A tab with nothing left to show offers Locate… to choose the file again. Connect the disk and its tabs fill in on their own
 - **Very long lines**: a file with an enormously long line, such as minified JSON or a one-line log, opens at once and stays quick: turning Word Wrap on or off no longer freezes the window, and typing in it is immediate. Such a line is shown in rows of about 2,000 characters, broken after a space or a comma where it can be; the file itself is never changed. Very large files jump to their end and take typing at once
 - **Open Recent**: File › Open Recent lists the files you opened or saved lately, newest first, and follows a file you moved
-- **Files changed by another app**: if another app changes a file you have open, ReadyPad shows the new text right away; if you have unsaved changes, a bar over the page asks: Reload (which you can undo) or Keep Mine. A file renamed while open is followed; one deleted keeps its tab and your text
+- **Files changed by another app**: if another app changes a file you have open, ReadyPad shows the new text right away; if you have unsaved changes, a bar over the page asks: Reload (which you can undo), Keep Mine or Keep Both. This works for files on another computer's shared folder too. A file renamed while open is followed; one deleted keeps its tab and your text
 - **Line numbers**: the first tool you turn on in Settings › Features. Each line is numbered beside the page (a long line that wraps gets one number), the line you're on is gently highlighted, and Edit › Go to Line (⌘L), or a click on the line and column in the status bar, jumps to any line, even in a file of hundreds of thousands of lines
 - **The Format menu and format bar**: choose the font, text size and line spacing of your pages; change case (UPPERCASE, lowercase, Title Case, Sentence case); and type Markdown marks for bold, italic, headings, lists and links with a shortcut. Your files stay plain text. View › Show Format Bar puts the same tools in a row under the tabs; it is hidden until you ask for it. Free for ever
 - **Word of a new version**: when one is out, a bar over the page says so, never a pop-up at launch. Turn it off in Settings › General, or look at once with ReadyPad › Check for Updates…
@@ -143,7 +143,7 @@ Windows has Notepad: launch it and a page is waiting, and your unsaved tabs are 
 | The Editor: a window of tabs, typing, files opened and saved exactly as they were | Done · December 2026: opens on a page, with tabs; files opened and saved exactly; menus, find and the status bar; any encoding and line ending |
 | Nothing Lost: every tab kept and restored, saved or not | Done · December 2026: tabs kept and restored after a quit, restart or crash; files moved, deleted or on a disconnected disk handled without losing a tab |
 | More When You Want It: the first optional tools, recent files, very large files | In progress · very long lines and very large files without freezing; recent files; noticing a file changed by another app; line numbers, the current line and Go to Line; text tools; syntax colouring for almost 200 languages, offered in a bar, never a dialog; an Encoding menu; search with regular expressions across all open tabs and in the files of a folder; named sessions, groups of tabs you switch between; column editing and a Column Editor for text and numbers; split view, one page in two panes; a document map, the page in miniature beside it. Every optional tool planned is built |
-| Polish and Release | Version 1.0.1 released · December 2026: the Format menu and format bar, and word of new versions; appearance, System, Light or Dark; the app icon; a 14-day trial, then one payment; signed and notarized by Apple; licence notices in ReadyPad › Acknowledgements. Next: more polish, and the Mac App Store |
+| Polish and Release | Version 1.0.2 released · December 2026: the Format menu and format bar, and word of new versions; appearance, System, Light or Dark; the app icon; a 14-day trial, then one payment; signed and notarized by Apple; licence notices in ReadyPad › Acknowledgements. Next: more polish, and the Mac App Store |
 
 ## Get Involved
 - **Questions, ideas, or just want to say hi?** Start a thread in [Discussions](../../discussions).
