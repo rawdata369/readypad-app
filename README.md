@@ -4,7 +4,7 @@
 
 ReadyPad opens on a page you can type into the moment you launch it. No folder to pick, no file to name, no dialog in the way. Every tab you leave open, saved or not, is still there the next time you open it, even after a restart. When you want a real file, save it, wherever and whenever you like.
 
-**Version 1.0.2** · [Download it at readypad.app](https://readypad.app/#get) · for Macs with Apple Silicon, macOS 15 and later
+**Version 1.0.3** · [Download it at readypad.app](https://readypad.app/#get) · for Macs with Apple Silicon, macOS 15 and later
 
 > This repository is ReadyPad's public home: progress, screenshots as they come, and a place for your questions and ideas. The app's source code is private while we build it.
 
@@ -143,7 +143,7 @@ Windows has Notepad: launch it and a page is waiting, and your unsaved tabs are 
 | The Editor: a window of tabs, typing, files opened and saved exactly as they were | Done · December 2026: opens on a page, with tabs; files opened and saved exactly; menus, find and the status bar; any encoding and line ending |
 | Nothing Lost: every tab kept and restored, saved or not | Done · December 2026: tabs kept and restored after a quit, restart or crash; files moved, deleted or on a disconnected disk handled without losing a tab |
 | More When You Want It: the first optional tools, recent files, very large files | In progress · very long lines and very large files without freezing; recent files; noticing a file changed by another app; line numbers, the current line and Go to Line; text tools; syntax colouring for almost 200 languages, offered in a bar, never a dialog; an Encoding menu; search with regular expressions across all open tabs and in the files of a folder; named sessions, groups of tabs you switch between; column editing and a Column Editor for text and numbers; split view, one page in two panes; a document map, the page in miniature beside it. Every optional tool planned is built |
-| Polish and Release | Version 1.0.2 released · December 2026: the Format menu and format bar, and word of new versions; appearance, System, Light or Dark; the app icon; a 14-day trial, then one payment; signed and notarized by Apple; licence notices in ReadyPad › Acknowledgements. Next: more polish, and the Mac App Store |
+| Polish and Release | Version 1.0.3 released · January 2027: the Format menu and format bar, and word of new versions; appearance, System, Light or Dark; the app icon; a 14-day trial, then one payment; signed and notarized by Apple; licence notices in ReadyPad › Acknowledgements. Next: more polish, and the Mac App Store |
 
 ## Get Involved
 - **Questions, ideas, or just want to say hi?** Start a thread in [Discussions](../../discussions).
